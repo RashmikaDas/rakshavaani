@@ -1,0 +1,977 @@
+{
+  "_source": "Minor-case steps follow the Indian First Aid Manual 2016 (7th ed.), Indian Red Cross Society / St John Ambulance, paraphrased (cuts D.6, nosebleed D.7.1, burns H.3.4-H.3.5, sprains E.11, insect stings J.3, skin foreign body K.5), cross-checked with NHS pages for burns and nosebleed. Burn cooling time is 20 minutes (NHS, British Burn Association); the Indian manual says 10-15 minutes or until pain eases. Serious-tier hold lines are NOT yet checked against the manual. Hindi text is unreviewed.",
+  "ui": {
+    "greeting": {
+      "en": "Tell me what happened.",
+      "hi": "बोलो, क्या हुआ?"
+    },
+    "unclear": {
+      "en": "Sound unclear. Say again or tap.",
+      "hi": "आवाज़ साफ़ नहीं आई। दोबारा बोलो या टैप करो।"
+    },
+    "unsure": {
+      "en": "Tap what is closest.",
+      "hi": "जो सबसे नज़दीक हो उसे दबाएँ।"
+    },
+    "callNow": {
+      "en": "Call 108 or 112 now.",
+      "hi": "अभी 108 या 112 पर कॉल करें।"
+    },
+    "referBanner": {
+      "en": "See a doctor at the nearest hospital or health centre.",
+      "hi": "नज़दीकी अस्पताल या स्वास्थ्य केंद्र में डॉक्टर को दिखाएँ।"
+    },
+    "disclaimer": {
+      "en": "First aid until help arrives. Not a diagnosis.",
+      "hi": "मदद आने तक प्राथमिक उपचार। यह जाँच या इलाज नहीं है।"
+    },
+    "done": {
+      "en": "All steps done. See a doctor if it gets worse.",
+      "hi": "सभी कदम पूरे हुए। हालत बिगड़े तो डॉक्टर को दिखाएँ।"
+    },
+    "tapMic": {
+      "en": "Tap the mic and tell me what happened",
+      "hi": "माइक दबाकर बताएँ क्या हुआ"
+    },
+    "listening": {
+      "en": "Listening…",
+      "hi": "सुन रहा हूँ…"
+    },
+    "heard": {
+      "en": "I heard:",
+      "hi": "मैंने सुना:"
+    },
+    "yes": {
+      "en": "Yes",
+      "hi": "हाँ"
+    },
+    "no": {
+      "en": "No",
+      "hi": "नहीं"
+    },
+    "next": {
+      "en": "Done, next",
+      "hi": "हो गया"
+    },
+    "repeat": {
+      "en": "Repeat",
+      "hi": "दोबारा"
+    },
+    "pause": {
+      "en": "Pause",
+      "hi": "रुकें"
+    },
+    "resume": {
+      "en": "Resume",
+      "hi": "जारी रखें"
+    },
+    "slower": {
+      "en": "Slower",
+      "hi": "धीरे"
+    },
+    "call108": {
+      "en": "Call 108",
+      "hi": "108 कॉल करें"
+    },
+    "call112": {
+      "en": "Call 112",
+      "hi": "112 कॉल करें"
+    },
+    "hospital": {
+      "en": "Hospitals near me",
+      "hi": "पास के अस्पताल"
+    },
+    "startOver": {
+      "en": "Start over",
+      "hi": "फिर से शुरू करें"
+    },
+    "pictures": {
+      "en": "Choose from pictures",
+      "hi": "तस्वीर से चुनें"
+    },
+    "callAsk": {
+      "en": "Call 112? Say yes.",
+      "hi": "112 कॉल करें? हाँ बोलो।"
+    },
+    "noVoice": {
+      "en": "No Hindi voice on this device. Reading aloud in English; the text stays in Hindi.",
+      "hi": "इस डिवाइस पर हिंदी आवाज़ नहीं है। आवाज़ अंग्रेज़ी में आएगी, लिखा हिंदी में है।"
+    },
+    "noMic": {
+      "en": "Microphone is off. Use the buttons.",
+      "hi": "माइक बंद है। बटन इस्तेमाल करें।"
+    },
+    "unsupported": {
+      "en": "This browser cannot hear you. Open in Chrome, or use the buttons.",
+      "hi": "यह ब्राउज़र आपकी आवाज़ नहीं सुन सकता। Chrome में खोलें, या बटन इस्तेमाल करें।"
+    },
+    "timerLeft": {
+      "en": "{m} minutes left",
+      "hi": "{m} मिनट बाकी"
+    },
+    "timerDone": {
+      "en": "Time is up. You can stop now.",
+      "hi": "समय पूरा हुआ। अब आप रुक सकते हैं।"
+    },
+    "stepOf": {
+      "en": "Step {n} of {t}",
+      "hi": "कदम {n} / {t}"
+    },
+    "summaryTitle": {
+      "en": "What we did",
+      "hi": "हमने क्या किया"
+    },
+    "startedAt": {
+      "en": "Started",
+      "hi": "शुरू"
+    },
+    "stepsDoneLbl": {
+      "en": "Steps done",
+      "hi": "पूरे हुए कदम"
+    },
+    "reasons": {
+      "en": "Why a doctor should see this",
+      "hi": "डॉक्टर को क्यों दिखाएँ"
+    },
+    "credits": {
+      "en": "Icons: OpenMoji (CC BY-SA 4.0). Steps based on the Indian First Aid Manual 2016.",
+      "hi": "आइकन: OpenMoji (CC BY-SA 4.0)। कदम भारतीय प्राथमिक चिकित्सा पुस्तिका 2016 पर आधारित।"
+    },
+    "quickCheck": {
+      "en": "Quick check",
+      "hi": "जल्दी जाँच"
+    },
+    "notThis": {
+      "en": "Not this? Choose from pictures",
+      "hi": "यह नहीं? तस्वीर से चुनें"
+    },
+    "tapToSpeak": {
+      "en": "Tap to speak",
+      "hi": "बोलने के लिए दबाएँ"
+    },
+    "hintStart": {
+      "en": "Say what happened, for example: my child spilled hot tea.",
+      "hi": "बताएँ क्या हुआ, जैसे: बच्चे पर गरम चाय गिर गई।"
+    },
+    "hintAsk": {
+      "en": "Say: yes, no, or repeat.",
+      "hi": "बोलें: हाँ, नहीं या दोबारा।"
+    },
+    "hintStep": {
+      "en": "Say: done, repeat, slower, or pause.",
+      "hi": "बोलें: हो गया, दोबारा, धीरे या रुको।"
+    },
+    "askShort": {
+      "en": "Say yes, no, or repeat.",
+      "hi": "हाँ, नहीं या दोबारा बोलें।"
+    },
+    "tapToAnswer": {
+      "en": "Tap to answer",
+      "hi": "जवाब देने के लिए दबाएँ"
+    }
+  },
+  "serious": [
+    {
+      "id": "cardiac_drowning",
+      "icon": "1FAC0",
+      "title": {
+        "en": "Not breathing, collapsed or drowning",
+        "hi": "साँस नहीं ले रहा, बेहोश या डूबा"
+      },
+      "keywords": [
+        "not breathing",
+        "stopped breathing",
+        "unconscious",
+        "collapsed",
+        "drowning",
+        "drowned",
+        "heart attack",
+        "cardiac arrest",
+        "behosh",
+        "बेहोश",
+        "साँस नहीं",
+        "सांस नहीं",
+        "डूब",
+        "हार्ट अटैक",
+        "दिल का दौरा"
+      ],
+      "hold": {
+        "en": [
+          "If they are not breathing normally, push hard and fast on the centre of the chest. Keep going until help arrives."
+        ],
+        "hi": [
+          "अगर वह ठीक से साँस नहीं ले रहा, तो छाती के बीच में ज़ोर से और तेज़ी से दबाएँ। मदद आने तक रुकें नहीं।"
+        ]
+      }
+    },
+    {
+      "id": "choking",
+      "icon": "1FAC1",
+      "title": {
+        "en": "Choking",
+        "hi": "गले में अटकना"
+      },
+      "keywords": [
+        "choking",
+        "choked",
+        "cannot breathe",
+        "can't breathe",
+        "stuck in throat",
+        "stuck in his throat",
+        "गला घुट",
+        "घुट रहा",
+        "दम घुट",
+        "गले में अटक",
+        "gale mein atak",
+        "dam ghut"
+      ],
+      "hold": {
+        "en": [
+          "If they can cough, tell them to keep coughing.",
+          "If they cannot cough, speak or breathe: give 5 hard slaps between the shoulder blades, then 5 abdominal thrusts, and repeat. For a baby under 1 year, follow the 112 operator."
+        ],
+        "hi": [
+          "अगर वह खाँस सकता है, तो उसे खाँसते रहने को कहें।",
+          "अगर वह खाँस, बोल या साँस नहीं ले पा रहा, तो कंधों के बीच 5 ज़ोर की थपकी दें, फिर पेट पर 5 बार दबाव दें, और दोहराएँ। 1 साल से छोटे बच्चे के लिए 112 ऑपरेटर की बात मानें।"
+        ]
+      }
+    },
+    {
+      "id": "severe_bleeding",
+      "icon": "1FA78",
+      "title": {
+        "en": "Severe bleeding",
+        "hi": "बहुत ज़्यादा खून बहना"
+      },
+      "keywords": [
+        "bleeding heavily",
+        "bleeding a lot",
+        "heavy bleeding",
+        "severe bleeding",
+        "won't stop bleeding",
+        "blood spurting",
+        "lots of blood",
+        "बहुत खून",
+        "खून बहुत",
+        "खून नहीं रुक",
+        "khoon nahi ruk",
+        "bahut khoon"
+      ],
+      "hold": {
+        "en": [
+          "Press hard on the wound with a clean cloth and keep pressing.",
+          "Do not lift the cloth to check. Add more cloth on top if it soaks through."
+        ],
+        "hi": [
+          "घाव को साफ़ कपड़े से ज़ोर से दबाएँ और दबाए रखें।",
+          "कपड़ा उठाकर न देखें। भीग जाए तो ऊपर और कपड़ा रखें।"
+        ]
+      }
+    },
+    {
+      "id": "allergic",
+      "icon": "26A0",
+      "title": {
+        "en": "Severe allergic reaction",
+        "hi": "गंभीर एलर्जी"
+      },
+      "keywords": [
+        "allergic reaction",
+        "anaphylaxis",
+        "swollen face",
+        "swollen lips",
+        "throat swelling",
+        "tongue swelling",
+        "wheezing",
+        "चेहरा सूज",
+        "होंठ सूज",
+        "गला सूज",
+        "एलर्जी"
+      ],
+      "hold": {
+        "en": [
+          "Help them lie down. If they feel faint, raise their legs. If breathing is hard, let them sit up.",
+          "Do not give food or drink."
+        ],
+        "hi": [
+          "उन्हें लिटाएँ। चक्कर आए तो पैर ऊपर उठाएँ। साँस लेने में दिक्कत हो तो बैठने दें।",
+          "खाने या पीने को कुछ न दें।"
+        ]
+      }
+    },
+    {
+      "id": "heat_sugar",
+      "icon": "1F321",
+      "title": {
+        "en": "Heatstroke, dehydration or low sugar",
+        "hi": "लू, पानी की कमी या शुगर कम"
+      },
+      "keywords": [
+        "heatstroke",
+        "heat stroke",
+        "heat exhaustion",
+        "dehydration",
+        "dehydrated",
+        "low sugar",
+        "low blood sugar",
+        "hypoglycemia",
+        "लू लग",
+        "हीट स्ट्रोक",
+        "शुगर कम",
+        "चीनी कम",
+        "पानी की कमी"
+      ],
+      "hold": {
+        "en": [
+          "Move them to a cool, shaded place and loosen tight clothes.",
+          "If they are fully awake and can swallow, give small sips of water, or a sweet drink if low sugar is likely. If not fully awake, give nothing by mouth."
+        ],
+        "hi": [
+          "उन्हें ठंडी, छायादार जगह ले जाएँ और कसे कपड़े ढीले करें।",
+          "अगर वे पूरी तरह होश में हैं और निगल सकते हैं, तो पानी के छोटे घूँट दें, या शुगर कम लगे तो मीठा पेय दें। पूरी तरह होश में न हों तो मुँह से कुछ न दें।"
+        ]
+      }
+    },
+    {
+      "id": "fracture_head_spine",
+      "icon": "1F9B4",
+      "title": {
+        "en": "Broken bone, head or spine injury",
+        "hi": "हड्डी टूटना, सिर या रीढ़ की चोट"
+      },
+      "keywords": [
+        "broken bone",
+        "fracture",
+        "fractured",
+        "head injury",
+        "hit his head",
+        "hit her head",
+        "neck injury",
+        "back injury",
+        "spine",
+        "सिर में चोट",
+        "हड्डी टूट",
+        "गर्दन में चोट",
+        "रीढ़"
+      ],
+      "hold": {
+        "en": [
+          "Do not move them unless they are in danger.",
+          "Keep them still and calm."
+        ],
+        "hi": [
+          "खतरा न हो तो उन्हें हिलाएँ नहीं।",
+          "उन्हें स्थिर और शांत रखें।"
+        ]
+      }
+    },
+    {
+      "id": "electric_shock",
+      "icon": "26A1",
+      "title": {
+        "en": "Electric shock",
+        "hi": "बिजली का झटका"
+      },
+      "keywords": [
+        "electric shock",
+        "electrocuted",
+        "current lag",
+        "got a shock",
+        "बिजली का झटका",
+        "करंट"
+      ],
+      "hold": {
+        "en": [
+          "Do not touch the person while the power is on.",
+          "Switch off the main power if you can do it safely, then call 108 or 112.",
+          "Do not move them unless they are in danger."
+        ],
+        "hi": [
+          "बिजली चालू हो तो व्यक्ति को न छुएँ।",
+          "सुरक्षित हो तो मेन स्विच बंद करें, फिर 108 या 112 पर कॉल करें।",
+          "खतरा न हो तो उन्हें हिलाएँ नहीं।"
+        ]
+      }
+    },
+    {
+      "id": "poisoning",
+      "icon": "2620",
+      "title": {
+        "en": "Poisoning",
+        "hi": "ज़हर"
+      },
+      "keywords": [
+        "poison",
+        "poisoned",
+        "poisoning",
+        "overdose",
+        "swallowed poison",
+        "swallowed phenyl",
+        "drank phenyl",
+        "drank poison",
+        "जहर",
+        "ज़हर पी",
+        "ज़हर खा",
+        "ओवरडोज़"
+      ],
+      "hold": {
+        "en": [
+          "Do not make them vomit.",
+          "Keep the packet or bottle to show the doctor."
+        ],
+        "hi": [
+          "उल्टी करवाने की कोशिश न करें।",
+          "डॉक्टर को दिखाने के लिए पैकेट या बोतल संभालकर रखें।"
+        ]
+      }
+    },
+    {
+      "id": "snake_scorpion",
+      "icon": "1F40D",
+      "title": {
+        "en": "Snake or scorpion bite",
+        "hi": "साँप या बिच्छू का काटना"
+      },
+      "keywords": [
+        "snake",
+        "snakebite",
+        "snake bite",
+        "scorpion",
+        "saanp",
+        "sanp",
+        "bichhu",
+        "साँप",
+        "सांप",
+        "बिच्छू",
+        "सर्प"
+      ],
+      "hold": {
+        "en": [
+          "Keep the person calm and still.",
+          "Do not cut the wound or suck out the venom."
+        ],
+        "hi": [
+          "व्यक्ति को शांत और स्थिर रखें।",
+          "घाव को न काटें और ज़हर चूसकर न निकालें।"
+        ]
+      }
+    },
+    {
+      "id": "other",
+      "icon": "1F691",
+      "title": {
+        "en": "Not sure",
+        "hi": "पक्का नहीं पता"
+      },
+      "keywords": [],
+      "hold": {
+        "en": [
+          "If you are unsure or the person looks very unwell, call 108 or 112."
+        ],
+        "hi": [
+          "अगर आप निश्चित नहीं हैं या व्यक्ति बहुत बीमार दिखता है, तो 108 या 112 पर कॉल करें।"
+        ]
+      }
+    }
+  ],
+  "minor": [
+    {
+      "id": "burn",
+      "icon": "1F525",
+      "title": {
+        "en": "a burn or scald",
+        "hi": "जलना या झुलसना"
+      },
+      "keywords": [
+        "burn",
+        "burnt",
+        "burned",
+        "scald",
+        "scalded",
+        "hot tea",
+        "hot water",
+        "hot oil",
+        "boiling",
+        "ghee",
+        "toothpaste",
+        "butter",
+        "garam chai",
+        "garam paani",
+        "garam pani",
+        "garam tel",
+        "jal gaya",
+        "jal gayi",
+        "jal gaye",
+        "jhulas",
+        "garam",
+        "जल गया",
+        "जल गई",
+        "जल गए",
+        "जला",
+        "जली",
+        "गरम चाय",
+        "गरम पानी",
+        "गरम तेल",
+        "उबलता",
+        "झुलस",
+        "गरम",
+        "घी",
+        "टूथपेस्ट",
+        "मक्खन"
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Move away from the heat. Make sure the burning has stopped.",
+            "hi": "गर्मी से दूर हो जाएँ। देखें कि जलना बंद हो गया है।"
+          }
+        },
+        {
+          "text": {
+            "en": "Hold the burn under cool running water for 20 minutes, starting now. Do not use ice or very cold water.",
+            "hi": "अभी से जलन को 20 मिनट तक ठंडे बहते पानी के नीचे रखें। बर्फ़ या बहुत ठंडा पानी न लगाएँ।"
+          },
+          "timer": 1200
+        },
+        {
+          "ask": {
+            "q": {
+              "en": "Quick check while the water runs. Is any of these true? Say yes if any, no if none.",
+              "hi": "पानी चलते रहने दें। जल्दी जाँच: क्या इनमें से कुछ भी सच है? कोई भी हो तो हाँ, कोई नहीं तो नहीं।"
+            },
+            "yes": {
+              "refer": {
+                "en": "Large, deep or sensitive-area burn, electrical or chemical burn, or a child or elderly person",
+                "hi": "बड़ी, गहरी या संवेदनशील जगह की जलन, बिजली या केमिकल से जलन, या बच्चा या बुज़ुर्ग"
+              }
+            },
+            "items": {
+              "en": [
+                "The burn is bigger than the person's hand.",
+                "It is deep: white, black or leathery skin.",
+                "It is on the face, hands, feet, joints or private parts.",
+                "It was caused by electricity or chemicals.",
+                "The person is a small child or elderly."
+              ],
+              "hi": [
+                "जलन व्यक्ति की हथेली से बड़ी है।",
+                "जलन गहरी है: त्वचा सफ़ेद, काली या चमड़े जैसी है।",
+                "जलन चेहरे, हाथ, पैर, जोड़ या गुप्तांगों पर है।",
+                "जलन बिजली या केमिकल से हुई है।",
+                "व्यक्ति छोटा बच्चा या बुज़ुर्ग है।"
+              ]
+            }
+          }
+        },
+        {
+          "text": {
+            "en": "While cooling, take off rings, bangles or clothing near the burn, unless they are stuck to the skin.",
+            "hi": "ठंडा करते समय जलन के पास की अंगूठी, चूड़ियाँ या कपड़े उतार दें, अगर वे त्वचा से चिपके न हों।"
+          }
+        },
+        {
+          "text": {
+            "en": "Do not burst blisters. Do not put ghee, toothpaste, butter, oil or creams on the burn.",
+            "hi": "छालों को न फोड़ें। जलन पर घी, टूथपेस्ट, मक्खन, तेल या क्रीम न लगाएँ।"
+          }
+        },
+        {
+          "text": {
+            "en": "When the 20 minutes are over, cover the burn loosely with a clean, non-fluffy cloth.",
+            "hi": "20 मिनट पूरे होने पर जलन को साफ़, रोएँ न छोड़ने वाले कपड़े से ढीला ढक दें।"
+          }
+        },
+        {
+          "text": {
+            "en": "Give the person plenty of fluids to drink.",
+            "hi": "व्यक्ति को पीने के लिए भरपूर तरल दें।"
+          }
+        }
+      ],
+      "doctor": {
+        "en": "Show the burn to a doctor or health centre. Go sooner if it smells bad, leaks pus, hurts more, swells, or there is fever.",
+        "hi": "जलन डॉक्टर या स्वास्थ्य केंद्र को दिखाएँ। बदबू आए, मवाद निकले, दर्द बढ़े, सूजन हो या बुखार आए तो जल्दी जाएँ।"
+      },
+      "myths": {
+        "words": [
+          "ghee",
+          "toothpaste",
+          "butter",
+          "ice",
+          "haldi",
+          "turmeric",
+          "oil",
+          "cream",
+          "vaseline",
+          "घी",
+          "टूथपेस्ट",
+          "मक्खन",
+          "बर्फ",
+          "हल्दी",
+          "तेल",
+          "क्रीम",
+          "वैसलीन"
+        ],
+        "reply": {
+          "en": "No. Do not put that on a burn. Keep it under cool running water.",
+          "hi": "नहीं। जलन पर यह न लगाएँ। ठंडा बहता पानी डालते रहें।"
+        }
+      }
+    },
+    {
+      "id": "cut",
+      "icon": "1FA79",
+      "title": {
+        "en": "a cut or scrape",
+        "hi": "कटना या छिलना"
+      },
+      "keywords": [
+        "cut",
+        "scrape",
+        "scraped",
+        "graze",
+        "grazed",
+        "scratch",
+        "wound",
+        "bleeding",
+        "bleed",
+        "knife",
+        "kat gaya",
+        "kat gayi",
+        "chhil gaya",
+        "chhil gayi",
+        "khoon",
+        "chot",
+        "कट गया",
+        "कट गई",
+        "कट",
+        "छिल गया",
+        "छिल गई",
+        "छिल",
+        "खरोंच",
+        "घाव",
+        "खून",
+        "चोट"
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Press firmly on the wound with a clean cloth. Keep pressing for a few minutes.",
+            "hi": "घाव को साफ़ कपड़े से मज़बूती से दबाएँ। कुछ मिनट दबाए रखें।"
+          }
+        },
+        {
+          "ask": {
+            "q": {
+              "en": "Is the bleeding heavy, or not slowing down?",
+              "hi": "क्या खून बहुत बह रहा है, या कम नहीं हो रहा?"
+            },
+            "yes": {
+              "escalate": "severe_bleeding"
+            }
+          }
+        },
+        {
+          "text": {
+            "en": "Rinse the wound with clean water until you cannot see dirt. Boiled and cooled water also works.",
+            "hi": "घाव को साफ़ पानी से तब तक धोएँ जब तक मिट्टी न दिखे। उबालकर ठंडा किया पानी भी चलेगा।"
+          }
+        },
+        {
+          "ask": {
+            "q": {
+              "en": "Now that you can see it: is the cut deep or wide open, or is something stuck in it?",
+              "hi": "अब घाव दिख रहा है: क्या कट गहरा या खुला हुआ है, या उसमें कुछ फँसा है?"
+            },
+            "yes": {
+              "refer": {
+                "en": "Deep wound or object stuck in it",
+                "hi": "गहरा घाव या उसमें कुछ फँसा है"
+              }
+            }
+          }
+        },
+        {
+          "text": {
+            "en": "Wash your hands if you can, then cover the wound with a clean cotton cloth or an adhesive strip. Do not bandage too tightly. If the skin below changes colour, swells or goes numb, loosen it.",
+            "hi": "हो सके तो हाथ धोकर घाव को साफ़ सूती कपड़े या चिपकने वाली पट्टी से ढकें। बहुत कसकर न बाँधें। नीचे की त्वचा का रंग बदले, सूजे या सुन्न हो जाए तो पट्टी ढीली करें।"
+          }
+        },
+        {
+          "text": {
+            "en": "Keep it dry. Clean the wound and change the dressing every 2 to 3 days.",
+            "hi": "इसे सूखा रखें। हर 2 से 3 दिन में घाव साफ़ करें और पट्टी बदलें।"
+          }
+        }
+      ],
+      "doctor": {
+        "en": "See a doctor if the pain gets worse, the skin around it is swollen, hot or red, it leaks pus, or there is fever.",
+        "hi": "दर्द बढ़े, आसपास की त्वचा सूजे, गरम या लाल हो, मवाद निकले या बुखार आए तो डॉक्टर को दिखाएँ।"
+      }
+    },
+    {
+      "id": "nosebleed",
+      "icon": "1F443",
+      "title": {
+        "en": "a nosebleed",
+        "hi": "नाक से खून"
+      },
+      "keywords": [
+        "nosebleed",
+        "nose bleed",
+        "nose bleeding",
+        "bleeding from nose",
+        "bleeding from the nose",
+        "naak se khoon",
+        "nakseer",
+        "नाक से खून",
+        "नकसीर"
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Sit down and lean forward. Breathe through the mouth. This stops blood being swallowed.",
+            "hi": "बैठ जाएँ और आगे की ओर झुकें। मुँह से साँस लें। इससे खून निगला नहीं जाएगा।"
+          }
+        },
+        {
+          "text": {
+            "en": "Pinch the soft part of the nose, just above the nostrils, with thumb and finger. Keep pinching for 10 to 15 minutes. Do not let go to check.",
+            "hi": "अंगूठे और उँगली से नथुनों के ठीक ऊपर नाक के नरम हिस्से को दबाएँ। 10 से 15 मिनट दबाए रखें। देखने के लिए बीच में न छोड़ें।"
+          },
+          "timer": 900
+        },
+        {
+          "ask": {
+            "q": {
+              "en": "Quick check. Was it after a hard blow, a fall or an accident, or is blood spurting, or is the person pale or sleepy, or on blood-thinning medicine?",
+              "hi": "जल्दी जाँच: क्या यह ज़ोर की चोट, गिरने या दुर्घटना के बाद हुआ, या खून तेज़ धार से निकल रहा है, या व्यक्ति पीला या सुस्त है, या खून पतला करने की दवा ले रहा है?"
+            },
+            "yes": {
+              "refer": {
+                "en": "Nosebleed after injury, spurting blood, or blood thinners",
+                "hi": "चोट के बाद नाक से खून, तेज़ धार, या खून पतला करने की दवा"
+              }
+            }
+          }
+        },
+        {
+          "text": {
+            "en": "When the time is up, let go gently. If it is still bleeding, get medical help. Do not blow or pick the nose for a day.",
+            "hi": "समय पूरा होने पर धीरे से छोड़ें। अगर अब भी खून बह रहा हो तो डॉक्टर की मदद लें। एक दिन तक नाक न छिनकें और न कुरेदें।"
+          }
+        }
+      ],
+      "doctor": {
+        "en": "Get medical help if it is still bleeding after 15 minutes.",
+        "hi": "15 मिनट बाद भी खून बहे तो डॉक्टर की मदद लें।"
+      }
+    },
+    {
+      "id": "sprain",
+      "icon": "1F9B6",
+      "title": {
+        "en": "a sprain or strain",
+        "hi": "मोच या खिंचाव"
+      },
+      "keywords": [
+        "sprain",
+        "sprained",
+        "strain",
+        "strained",
+        "twisted ankle",
+        "twisted his ankle",
+        "twisted her ankle",
+        "twisted my ankle",
+        "pulled muscle",
+        "muscle pull",
+        "moch",
+        "मोच",
+        "मांसपेशी खिंच",
+        "पैर मुड़"
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Stop the activity and rest the injured part.",
+            "hi": "गतिविधि रोक दें और चोटिल हिस्से को आराम दें।"
+          }
+        },
+        {
+          "ask": {
+            "q": {
+              "en": "Is the pain severe, or can they not move it or put weight on it, or does it look bent or out of shape?",
+              "hi": "क्या दर्द बहुत तेज़ है, या वे इसे हिला नहीं पा रहे या उस पर वज़न नहीं डाल पा रहे, या वह टेढ़ा दिखता है?"
+            },
+            "yes": {
+              "refer": {
+                "en": "Severe pain, cannot move it, or a possible fracture",
+                "hi": "तेज़ दर्द, हिला नहीं पा रहे, या हड्डी टूटने की आशंका"
+              }
+            }
+          }
+        },
+        {
+          "text": {
+            "en": "Wrap ice in a cloth or towel and hold it on the injury. Ice must not touch the skin. If you have no ice, use a cold wet cloth. Do not keep it on for more than 20 minutes.",
+            "hi": "बर्फ़ को कपड़े या तौलिये में लपेटकर चोट पर रखें। बर्फ़ सीधे त्वचा को न छुए। बर्फ़ न हो तो ठंडे पानी में भीगा कपड़ा रखें। 20 मिनट से ज़्यादा न रखें।"
+          },
+          "timer": 1200
+        },
+        {
+          "text": {
+            "en": "Do not massage the injury and do not put heat on it.",
+            "hi": "चोट की मालिश न करें और उस पर गर्मी या सेंक न दें।"
+          }
+        },
+        {
+          "text": {
+            "en": "A tight crepe or compression bandage is not needed.",
+            "hi": "कसकर क्रेप या कम्प्रेशन पट्टी बाँधने की ज़रूरत नहीं है।"
+          }
+        }
+      ],
+      "doctor": {
+        "en": "Get it checked at a health centre, especially if the pain does not get better or gets worse, or moving it is hard.",
+        "hi": "नज़दीकी स्वास्थ्य केंद्र में दिखाएँ, खासकर अगर दर्द कम न हो या बढ़े, या हिलाना मुश्किल हो।"
+      }
+    },
+    {
+      "id": "sting",
+      "icon": "1F41D",
+      "title": {
+        "en": "an insect bite or sting",
+        "hi": "कीड़े का काटना या डंक"
+      },
+      "keywords": [
+        "bee",
+        "wasp",
+        "hornet",
+        "sting",
+        "stung",
+        "insect bite",
+        "insect",
+        "mosquito",
+        "madhumakkhi",
+        "tatiya",
+        "dank",
+        "keeda kaat",
+        "मधुमक्खी",
+        "ततैया",
+        "डंक",
+        "कीड़ा काट",
+        "कीड़े ने काट",
+        "मच्छर"
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Move calmly away from the insects. Keep the person calm.",
+            "hi": "कीड़ों से शांति से दूर हो जाएँ। व्यक्ति को शांत रखें।"
+          }
+        },
+        {
+          "ask": {
+            "q": {
+              "en": "Do they have trouble breathing or swallowing, a swollen face, lips or tongue, wheezing, dizziness, a rash all over, or was the sting inside the mouth or throat?",
+              "hi": "क्या साँस लेने या निगलने में तकलीफ़ है, चेहरा, होंठ या जीभ सूजी है, घरघराहट है, चक्कर आ रहे हैं, पूरे शरीर पर दाने हैं, या डंक मुँह या गले के अंदर लगा है?"
+            },
+            "yes": {
+              "escalate": "allergic"
+            }
+          }
+        },
+        {
+          "text": {
+            "en": "If a bee sting is still in the skin, slide a fingernail or the edge of a card across it, from underneath, to flick it out.",
+            "hi": "अगर मधुमक्खी का डंक त्वचा में है, तो नाखून या कार्ड के किनारे को नीचे से सरकाकर उसे निकाल दें।"
+          }
+        },
+        {
+          "text": {
+            "en": "Wash the area with soap and water.",
+            "hi": "उस जगह को साबुन और पानी से धो लें।"
+          }
+        },
+        {
+          "text": {
+            "en": "Do not cut or suck the bite. Do not rub herbs on it.",
+            "hi": "काटे हुए हिस्से को न काटें और न चूसें। उस पर जड़ी-बूटी न रगड़ें।"
+          }
+        },
+        {
+          "text": {
+            "en": "Cool it with ice wrapped in a cloth, or with cold water, for up to 20 minutes at a time.",
+            "hi": "बर्फ़ को कपड़े में लपेटकर, या ठंडे पानी से, एक बार में 20 मिनट तक ठंडक दें।"
+          },
+          "timer": 1200
+        }
+      ],
+      "doctor": {
+        "en": "See a doctor if the pain does not get better or gets worse. If swelling spreads to the face or breathing gets hard, call 108 or 112.",
+        "hi": "दर्द कम न हो या बढ़े तो डॉक्टर को दिखाएँ। सूजन चेहरे तक फैले या साँस लेना मुश्किल हो तो 108 या 112 पर कॉल करें।"
+      }
+    },
+    {
+      "id": "splinter",
+      "icon": "1FAB5",
+      "title": {
+        "en": "a splinter or something stuck in the skin",
+        "hi": "फाँस या त्वचा में फँसी चीज़"
+      },
+      "keywords": [
+        "splinter",
+        "thorn",
+        "needle stuck",
+        "stuck in skin",
+        "stuck in his finger",
+        "stuck in my finger",
+        "kaanta",
+        "kanta",
+        "phans",
+        "फाँस",
+        "काँटा",
+        "चुभ गया",
+        "चुभ गई"
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Wash your hands and the area with soap and water.",
+            "hi": "साबुन और पानी से अपने हाथ और उस जगह को धो लें।"
+          }
+        },
+        {
+          "ask": {
+            "q": {
+              "en": "Is it glass or metal, deep, hard to grip, or is the area bleeding a lot?",
+              "hi": "क्या यह काँच या धातु है, गहराई में है, पकड़ना मुश्किल है, या बहुत खून बह रहा है?"
+            },
+            "yes": {
+              "refer": {
+                "en": "Object not easy to remove",
+                "hi": "चीज़ आसानी से निकल नहीं सकती"
+              }
+            }
+          }
+        },
+        {
+          "text": {
+            "en": "If it is a small wood splinter that is easy to remove, gently pull it out. Otherwise do not dig or fiddle with it.",
+            "hi": "अगर यह लकड़ी की छोटी फाँस है और आसानी से निकल सकती है, तो धीरे से खींचकर निकाल लें। वरना कुरेदें नहीं।"
+          }
+        },
+        {
+          "text": {
+            "en": "If it bleeds, press with a clean cloth as for a small cut, then cover with a clean cotton cloth.",
+            "hi": "खून निकले तो छोटे कट की तरह साफ़ कपड़े से दबाएँ, फिर साफ़ सूती कपड़े से ढक दें।"
+          }
+        }
+      ],
+      "doctor": {
+        "en": "If it is not easy to remove, cover the area and go to a health centre. Watch for pain, swelling, redness, pus or fever.",
+        "hi": "आसानी से न निकले तो जगह को ढककर स्वास्थ्य केंद्र जाएँ। दर्द, सूजन, लालिमा, मवाद या बुखार पर ध्यान दें।"
+      }
+    }
+  ]
+}
