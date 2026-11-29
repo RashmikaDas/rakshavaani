@@ -35,3 +35,4 @@ Voice needs Chrome or Edge on localhost or https. In other browsers the buttons 
 - Hindi text was written for this project and should be reviewed (see HINDI_REVIEW.md).
 - Tamil is not included for version 1. Adding a language means adding its strings to `cases.json`.
 - Icons: emoji by default, or OpenMoji (CC BY-SA 4.0) if you add the files, see `public/img/README.txt`.
+
